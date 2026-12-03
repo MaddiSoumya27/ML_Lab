@@ -1,0 +1,11 @@
+import numpy as np
+a=np.array([1, 2, 3, 4, 5])
+b=np.array([5, 4, 3, 2, 1])
+print("Array a:", a)
+print("Array b:", b)
+print("Mean of a:", np.mean(a))
+print("Mean of b:", np.mean(b))
+print("Standard deviation of a:", np.std(a))
+print("Standard deviation of b:", np.std(b))
+print("Median of a:", np.median(a))
+print("Median of b:", np.median(b))
